@@ -64,8 +64,7 @@ export default function FilesPage() {
         const csvText = await response.text()
         
         const lines = csvText.trim().split('\n')
-        const headers = lines[0].split(',')
-        
+
         const parsedFiles: FileData[] = lines.slice(1).map(line => {
           const values = line.split(',')
           return {
