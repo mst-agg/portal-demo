@@ -1,0 +1,16 @@
+id,name,type,size,sizeBytes,dateModified,investor,iconType
+1,Project_Report_2025.pdf,PDF,2.4 MB,2400000,2025-12-15,John Smith,FileText
+2,Budget_Spreadsheet.xlsx,Excel,856 KB,856000,2025-12-13,,File
+3,Company_Logo.png,Image,143 KB,143000,2025-12-10,Sarah Johnson,Image
+4,Meeting_Notes.docx,Word,95 KB,95000,2025-12-05,Michael Brown,FileText
+5,Presentation_Q4.pptx,PowerPoint,12.7 MB,12700000,2025-11-28,John Doe,File
+6,Database_Backup.sql,SQL,4.2 MB,4200000,2025-11-20,Emma Davis,File
+7,Financial_Analysis.xlsx,Excel,1.8 MB,1800000,2025-10-25,Robert Wilson,File
+8,Marketing_Strategy.pdf,PDF,3.1 MB,3100000,2025-10-10,,FileText
+9,User_Manual.docx,Word,789 KB,789000,2025-09-22,Jennifer Lee,FileText
+10,Sales_Report_Q1.xlsx,Excel,2.1 MB,2100000,2025-08-15,David Chen,File
+11,Product_Images.zip,Archive,15.3 MB,15300000,2025-07-20,,File
+12,Training_Video.mp4,Video,45.2 MB,45200000,2025-06-10,Amanda Torres,File
+13,Contract_Template.pdf,PDF,567 KB,567000,2025-05-05,Mark Johnson,FileText
+14,Inventory_List.csv,CSV,234 KB,234000,2025-03-15,,File
+15,System_Backup.tar,Archive,8.9 MB,8900000,2025-01-20,Lisa Wang,File 
